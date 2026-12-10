@@ -48,6 +48,7 @@ This is an adult, nonclinical educational curriculum. It is not psychotherapy, d
 | H02 | Select and prioritize a change | Justify one behavior using COM-B and feasibility |
 | H03 | 90-day plan and recovery protocol | Produce a realistic intervention, measures and review schedule |
 | H04 | Capstone defense and transfer | Defend the plan, critique evidence, adapt it to an unfamiliar case |
+| H05 | Delayed review and next-cycle design | Reassess retention and transfer, distinguish observed from planned behavior, and revise the next cycle |
 
 ## Evidence and assessment
 Milestone evidence after A (analysis), B (life-design prototype), C (mechanism/translation), D/E (intervention design), F (measurement and decision), G (maintenance), H (integrated capstone). Assess conceptual accuracy, evidence calibration, intervention fit, feasibility/safety, and adaptation. Formal items are teacher-selected one at a time, with feedback review and evidence gates under DLA-EVAL01. Fictional cases are acceptable; private disclosure and personal success are not required. No mastery claims from exposure or a habit streak. Delayed retrieval and transfer are separate. No assessment keys are published here. Each formal lesson requires source inspection, an aligned separate learner textbook/workbook and instructor plan, substantive independent and live preparation, workload review, applicable visual checks, and approval/readiness before delivery.
