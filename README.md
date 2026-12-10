@@ -1,77 +1,50 @@
-# The Science and Art of Life Change
-**Design R2 / v0.3.0 — 2026-12-09 — final proposed architecture, not adopted or teaching-ready**
+# Life Change: Build the Life You Want
+**Book-first design v0.1.0 | Proposed | 2026-12-09**
 
-This is an adult, nonclinical educational curriculum. It is not psychotherapy, diagnosis, medical treatment, or a guarantee of personal transformation. Proposed route: ORIGINAL (not yet adopted). Instruction and assessment: Persian with canonical English terminology; authored materials: English by default. No skill modification or publication is authorized. Public repository: only original educational writing, public source links and nonpersonal examples; no copyrighted source files, private learner data or assessment keys.
+## Purpose and scope
+A practical adult course on changing one's life through sustainable habits. The two books are the required content spine; the original Dan Koe video provides the reflection-to-action arc; selected Andrew Huberman YouTube episodes explain mechanisms and practical alternatives. Other science supports or qualifies specific claims only. This is NOT a general survey of psychology or neuroscience. The former 40-session academic design remains on main; its inherited evidence and assessment files on this branch are historical, not the active syllabus.
 
-## Architecture
-40 sessions in eight modules; 30 hours of prepared live teaching, 30 hours independent textbook study, estimated 20 hours practice/project (80 hours total). Workload and route require owner approval. A 90-day optional personal experiment may extend beyond instruction. Neuroscience is embedded at the point of need, not a duplicate parallel course. Prerequisite: general adult literacy; just-in-time biology, psychology and elementary data interpretation. The capstone begins early and is refined throughout. No medical interventions, supplements or dopamine manipulation protocols.
+Primary sources: James Clear, *Atomic Habits* (2018), and Wendy Wood, *Good Habits, Bad Habits* (2019; supplied Indonesian translation 2020). Complementary core media: Dan Koe, [How to fix your entire life in 1 day](https://www.youtube.com/watch?v=K8K09g9XR4s), and Huberman Lab's curated episodes. See [source map](curriculum/BOOK-FIRST-SOURCES.md) for exact reading anchors, access limitations, and video links. Never upload the books to this public repository.
 
-## Roadmap and measurable outcomes
-| ID | Topic | Observable performance |
-|---|---|---|
-| A01 | Knowing–doing gap and evidence literacy | Distinguish intention, action, outcome and causal evidence |
-| A02 | Behavior systems: automatic and deliberate action | Contrast goal-directed action, habit and reflex |
-| A03 | COM-B: capability, opportunity, motivation | Analyze a fictional barrier using all three dimensions |
-| A04 | Learning and neuroplasticity | Explain experience-dependent change without inferring brain changes from subjective reports |
-| A05 | Baseline observation; goals vs systems | Specify a behavior, baseline, feasible opportunity and outcome |
-| B01 | Values, needs, goals and constraints | Distinguish values from measurable goals |
-| B02 | Well-being, meaning, relationships and evidence-based interventions | Compare plausible routes and tradeoffs without imposing a universal ideal |
-| B03 | Self-determination, autonomous motivation and self-efficacy | Distinguish motivation quality and task-specific efficacy; select supportive conditions |
-| B04 | Identity and interpretations of difficulty | Explain bidirectional context-sensitive identity–behavior relations |
-| B05 | Life design: multiple futures and prototypes | Compare three possible futures and design a reversible test |
-| C01 | Neural circuits of goal-directed and habitual action | Explain cortical–striatal roles and human/animal evidence limits |
-| C02 | Reward learning, wanting, liking and dopamine | Distinguish reward prediction error, motivation, pleasure and reinforcement |
-| C03 | Executive function and attention | Identify inhibition, working memory and flexibility barriers |
-| C04 | Stress, emotion and procrastination | Compare mood repair, task ambiguity, resources and other plausible causes |
-| C05 | Sleep, circadian rhythm and cognitive readiness | Identify low-risk environmental supports and avoid universal timing claims |
-| D01 | Habit cues, automaticity and context | Map a target behavior and distinguish frequency from automaticity |
-| D02 | Environmental redesign and social opportunity | Select changes that address identified COM-B barriers |
-| D03 | Friction, small steps and task initiation | Design an achievable starter action and a growth criterion |
-| D04 | Implementation intentions, habit stacking and mental contrasting | Construct a cue-specific if–then plan using a realistic obstacle |
-| D05 | Reinforcement, satisfaction and intrinsic motivation | Choose reward/feedback strategies and explain risks of controlling rewards |
-| E01 | Unwanted habits and replacement behavior | Propose a safe replacement and change its cue context |
-| E02 | Avoidance, perfectionism and uncertainty | Test competing explanations rather than infer unconscious motives |
-| E03 | Psychological flexibility and value-aligned action | Apply a nonclinical WHO-inspired stress-management exercise or fictional example |
-| E04 | Social support, structural barriers and self-compassion | Identify external constraints and select a feasible response without blame |
-| E05 | Behavior intervention workshop | Map selected techniques to barriers and define a feasible trial |
-| F01 | Goal-setting and control-theory feedback | Distinguish target, observation, discrepancy and adjustment |
-| F02 | Monitoring and measurement | Define process, outcome and automaticity measures; recognize proxy failures |
-| F03 | Personal experiments and causal uncertainty | Design a bounded baseline/intervention comparison and name confounders |
-| F04 | Systems thinking and bottlenecks | Identify a plausible leverage point and unintended consequences |
-| F05 | Review and adaptation | Decide whether to continue, revise or abandon a method using evidence |
-| G01 | Maintenance and recovery from lapses | Design a lapse-recovery plan without shame or rigid streaks |
-| G02 | Context change and generalization | Adapt a routine to a new environment and retest it |
-| G03 | Skill progression, individual differences, challenge and feedback | Select manageable task difficulty and distinguish skill from habit |
-| G04 | Ethical gamification and rewards | Evaluate optional game mechanics against autonomy and real outcomes |
-| G05 | Goal adjustment, disengagement, reengagement and sustainable routines | Identify when persistence is counterproductive and revise priorities |
-| H01 | Life redesign workshop | Produce a values-aligned vision and noncoercive anti-vision |
-| H02 | Select and prioritize a change | Justify one behavior using COM-B and feasibility |
-| H03 | 90-day plan and recovery protocol | Produce a realistic intervention, measures and review schedule |
-| H04 | Capstone defense and transfer | Defend the plan, critique evidence, adapt it to an unfamiliar case |
-| H05 | Delayed review and next-cycle design | Reassess retention and transfer, distinguish observed from planned behavior, and revise the next cycle |
+## Teaching approach
+Begin with the actual life direction the learner wants to explore; work through Clear's four laws and Wood's context, repetition and reward model; apply every phase to one feasible behavior; compare author claims instead of forcing agreement. Use small experiments, worked examples, reflection, and feedback. No standalone anatomy/statistics survey. Teach only necessary prerequisites in context. Instruction/assessment in Persian, English terminology preserved; English repository artifacts. Fictional cases acceptable; personal disclosure optional. Nonclinical scope; no supplements, medical protocols, addiction treatment or guarantees.
 
-## Evidence and assessment
-Milestone evidence after A (analysis), B (life-design prototype), C (mechanism/translation), D/E (intervention design), F (measurement and decision), G (maintenance), H (integrated capstone). Assess conceptual accuracy, evidence calibration, intervention fit, feasibility/safety, and adaptation. Formal items are teacher-selected one at a time, with feedback review and evidence gates under DLA-EVAL01. Fictional cases are acceptable; private disclosure and personal success are not required. No mastery claims from exposure or a habit streak. Delayed retrieval and transfer are separate. No assessment keys are published here. Each formal lesson requires source inspection, an aligned separate learner textbook/workbook and instructor plan, substantive independent and live preparation, workload review, applicable visual checks, and approval/readiness before delivery.
+Proposed route: SOURCE_BASED because these two existing books form the instructional spine, rather than an original replacement textbook. Formal adoption is not established; do not activate disabled PA/SB pathways or bypass existing readiness gates. This is a bounded design proposal, not a ready-to-teach claim. Proposed pacing: 24 lessons, 45 minutes live each (18 h), approximately 30–45 minutes selected source study per lesson (12–18 h), plus 15–30 minutes practice (6–12 h), estimated 36–48 h excluding optional extended habit observation. Exact source workload must be verified before adoption. Course duration is distinct from habit formation time.
 
-## Source policy and critical decisions
-See [Evidence register](research/EVIDENCE.md). Use established COM-B and behavior-change techniques for diagnosis and intervention selection, SDT and IBM for motivation/identity, Stanford Life Design for prototypes, habit science for automaticity, goal and monitoring research for self-regulation, and maintenance literature for persistence. This sequencing is an instructional integration, not a new validated theory.
-- Treat Clear's 1% example as mathematical illustration; no guaranteed growth rate.
-- Treat Koe's one-day reset as reflection and initial planning; reject guaranteed transformation and universal unconscious motive claims.
-- Treat Huberman's 21+21-day cycle and exact random reward schedule as optional hypotheses, not universal validated protocols. Distinguish neural mechanisms from directly tested human behavior interventions.
-- Avoid one-neurotransmitter explanations, rigid time windows, dopamine level inferences and unsafe biohacking.
-- Do not make gamification compulsory or replace autonomy with points.
-- Start with one feasible behavior, not a mandatory six-habit challenge.
+## Roadmap and evidence
+AH = Atomic Habits chapter number; WW = Wood chapter number; DK = Dan Koe video section; H = Huberman episode; source IDs and page ranges in source map. Each row has a measurable performance criterion. Assessment specs are public, not private keys.
 
-## R2 design decisions and traceability
-- Preserve all 40 stable session IDs, eight modules and the 80-hour proposed workload. No extra standalone prerequisite course, no unapproved workload adoption. Embed just-in-time foundations in A04/C01 and F02/F03; neuroscience mechanisms taught in C and retrieved in applied modules without duplication.
-- Distinguish behavioral frequency, automaticity, actual skill and meaningful life outcomes. Use task-specific self-efficacy, self-concordance and structural constraints; don't equate confidence or productivity with wellbeing.
-- Goal adjustment includes disengagement and reengagement, not persistence at any cost. Gamification is optional, with no compulsory streaks, punishment or comparison. Single-person observations inform decisions, not universal causal claims.
-- [Coverage and assessment matrix](curriculum/ASSESSMENT-MATRIX.md): 40 objective/evidence specifications, source mappings, dependencies, anticipated misconceptions, rubric, permitted aids, feedback and progression rules; book/video/topic crosswalk.
-- [Evidence register](research/EVIDENCE.md): retain 33 R1 sources and append 23 R2 evidence entries. The R2 review covers the five previously identified topical gaps, plus related supporting concepts. Evidence strength and access remain source-specific.
-- Learner-facing explanations and evaluations in Persian with English terminology; authoring in English by default. Public repository only contains original design, research references and public task specifications. Private assessment keys, personal data and restricted books remain outside it.
-- H05 is a delayed review, planned at least one week after H04 where feasible; no mandatory 90-day wait for educational evaluation. The optional 90-day behavioral experiment is separate from the 80 hours and may continue after teaching. No guaranteed life outcomes.
-- Design is a synthesis of established frameworks, not a new empirically validated theory. No formal review or teaching authorization inferred from this commit.
+| ID | Lesson | Core reading | Complement | Observable output |
+|---|---|---|---|---|
+| S01 | Why change fails: intention vs action | AH1; WW1 | DK I–II | Compare intention, behavior and actual outcome in a real or fictional example |
+| S02 | Direction, vision and anti-vision | AH1–2; WW1 | DK VI (morning); H3 | State a desired direction, one unwanted trajectory, and a feasible priority without shame |
+| S03 | Identity and the habitual self | AH2; WW2–3 | DK I–III; H1 | Explain reciprocal identity–behavior relation and distinguish automatic behavior from hidden motive |
+| S04 | Goals, systems and a baseline | AH1,4; WW2 | DK V; H3 | Specify one observable habit, its context and baseline; distinguish goal from system |
+| S05 | How habits work | AH3; WW3 | H1 | Compare four-stage habit loop with context–response learning; explain automaticity |
+| S06 | Knowledge, willpower and self-control | AH7; WW4–5 | DK II; H1 | Explain why information and commitment may fail; select one environmental alternative |
+| S07 | Make it obvious: noticing and cues | AH4; WW2,6 | H1 | Build a neutral habit/context observation log and identify a reliable cue |
+| S08 | Implementation intentions and habit stacking | AH5; WW6 | H1; R2 | Construct a precise cue-linked plan and test its fit |
+| S09 | Design the environment | AH6–7; WW6 | H1 | Change a cue or friction point, with observable predicted effect |
+| S10 | Make it attractive: craving, reward, motivation | AH8; WW8 | H2 | Distinguish wanting, liking, reward and reinforcement; select enjoyable action |
+| S11 | Social context and belonging | AH9; WW15 | DK III | Identify social norms and voluntary support; choose a noncoercive strategy |
+| S12 | Why unwanted habits persist | AH10; WW5,12 | DK II; H1 | Compare competing explanations; choose a safe replacement instead of assuming hidden motives |
+| S13 | Make it easy: repetition and automaticity | AH11; WW7 | H1; R1 | Design stable repeated practice; distinguish repetition from automaticity |
+| S14 | Friction and the path of least effort | AH12; WW6,10 | H1 | Reduce friction for desired action and increase friction for unwanted action without coercion |
+| S15 | Two-minute rule and starting rituals | AH13; WW7,9 | H1,H4 | Specify a small starter behavior and how it will grow into meaningful practice |
+| S16 | Commitment devices and defaults | AH14; WW10 | H3 | Choose a reversible environment/default change; identify tradeoffs and safeguards |
+| S17 | Make it satisfying: immediate feedback | AH15; WW8 | H2,H3 | Compare intrinsic enjoyment, informational feedback and external rewards; choose appropriate feedback |
+| S18 | Tracking, consistency and recovery | AH16; WW9,12 | H1; R1 | Track opportunity-based completion and automaticity separately; plan return after lapse |
+| S19 | Accountability and supportive environments | AH17; WW15 | H3 | Choose voluntary accountability; critique public pressure and unnecessary punishment |
+| S20 | Breaking habits through context change | AH7,10,14; WW11–13; phone-checking epilogue case | H1 | Design cue disruption and replacement plan for a low-risk habit; addiction chapter conceptual only |
+| S21 | Making progress beyond repetition | AH18–19; WW14 | H4 | Select manageable challenge and skill feedback; distinguish habit initiation from skill improvement |
+| S22 | Reflecting, reviewing and revising | AH20; WW12,14; epilogue | DK IV–V; H3 | Review observations; justify continue, revise or stop; no fixed identity or developmental ranking |
+| S23 | One-day life reset workshop | AH1–2,5,16; WW6–8 | DK VI (morning/day/evening); H3 | Draft a reflection-to-action plan: priority, context, tiny action, review and recovery |
+| S24 | Life as a game? Sustainable personal system | AH19–20; WW14–15 | DK VII; H1,H3 | Defend a flexible habit system and optional game mechanics; transfer to a different scenario |
 
-## Status and remaining gates
-R2 closes the identified design-level research coverage gaps and supplies a proposed assessment architecture. Targeted narrative review, not a systematic review. Some new and prior articles available only as abstracts or indexed excerpts; full-text access remains unverified for others. Selected official Huberman transcript/excerpts and the uploaded Atomic Habits table of contents/relevant excerpts are not complete close readings or audiovisual inspection. Full prior locator audit was not repeated. No course or skill release, independent review, learner evaluation, complete textbook/workbook, formal readiness or automatic mentor access claimed.
-Next: owner decision on exact proposed architecture, ORIGINAL route and workload; complete source-specific reading/access/rights checks, prepare separate A01 learner textbook/workbook and instructor dossier with private items, validate and independently review applicable material, then obtain authorized teaching start. No skill changes.
+## Learning progression
+S01–04: direction and observation; S05–09: cue and context; S10–12: motivation/social influences; S13–16: repetition and friction; S17–20: reward, maintenance and replacement; S21–24: improvement and life reset. Begin a small project at S04; update it after each module. The optional one-day reset is planning/reflection, not a promise of complete change. Select a single low-risk behavior, not six simultaneous habits. Habit tracking may continue beyond the course.
+
+Teacher-selected checks at S04, S09, S12, S16, S20 and S24 use a fresh self-contained case, assess the row's outcome, and require accurate explanation, appropriate application and realistic evidence limits. Independent performance is distinguished from AI-supported practice. No forced private disclosure or assessment of personal success. A delayed transfer check is proposed after S24 at a suitable interval, not a required extra formal session unless separately approved. Under DLA-EVAL01, administer one justified item at a time, wait for answer, provide permitted feedback, and wait for explicit advance after feedback; unmet required criteria remain unverified and block dependent progression only. No test keys or learner records in public GitHub.
+
+## Design status
+Source-led roadmap created from exact source structure and selected inspected passages. Not a full reading of both books or all podcast recordings; the uploaded Wood scan is Indonesian, so verify required pages visually and use accurate paraphrase in Persian during teaching. Source-based formal readiness, scope adoption, exact lesson preparation, access/rights checks, and applicable review remain pending. No skill modification, no merge to main, no formal teaching started. The inherited general curriculum files are not required reading.
