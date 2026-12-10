@@ -1,5 +1,5 @@
 # The Science and Art of Life Change
-**Design R1 / v0.2.0 — 2026-12-09 — PROPOSED, not teaching-ready**
+**Design R2 / v0.3.0 — 2026-12-09 — final proposed architecture, not adopted or teaching-ready**
 
 This is an adult, nonclinical educational curriculum. It is not psychotherapy, diagnosis, medical treatment, or a guarantee of personal transformation. Proposed route: ORIGINAL (not yet adopted). Instruction and assessment: Persian with canonical English terminology; authored materials: English by default. No skill modification or publication is authorized. Public repository: only original educational writing, public source links and nonpersonal examples; no copyrighted source files, private learner data or assessment keys.
 
@@ -15,8 +15,8 @@ This is an adult, nonclinical educational curriculum. It is not psychotherapy, d
 | A04 | Learning and neuroplasticity | Explain experience-dependent change without inferring brain changes from subjective reports |
 | A05 | Baseline observation; goals vs systems | Specify a behavior, baseline, feasible opportunity and outcome |
 | B01 | Values, needs, goals and constraints | Distinguish values from measurable goals |
-| B02 | Well-being, meaning and relationships | Compare competing life priorities without imposing a universal ideal |
-| B03 | Self-determination and autonomous motivation | Distinguish autonomous and controlled motivation and select supportive conditions |
+| B02 | Well-being, meaning, relationships and evidence-based interventions | Compare plausible routes and tradeoffs without imposing a universal ideal |
+| B03 | Self-determination, autonomous motivation and self-efficacy | Distinguish motivation quality and task-specific efficacy; select supportive conditions |
 | B04 | Identity and interpretations of difficulty | Explain bidirectional context-sensitive identity–behavior relations |
 | B05 | Life design: multiple futures and prototypes | Compare three possible futures and design a reversible test |
 | C01 | Neural circuits of goal-directed and habitual action | Explain cortical–striatal roles and human/animal evidence limits |
@@ -35,15 +35,15 @@ This is an adult, nonclinical educational curriculum. It is not psychotherapy, d
 | E04 | Social support, structural barriers and self-compassion | Identify external constraints and select a feasible response without blame |
 | E05 | Behavior intervention workshop | Map selected techniques to barriers and define a feasible trial |
 | F01 | Goal-setting and control-theory feedback | Distinguish target, observation, discrepancy and adjustment |
-| F02 | Monitoring and measurement | Define process and outcome measures; recognize proxy failures |
+| F02 | Monitoring and measurement | Define process, outcome and automaticity measures; recognize proxy failures |
 | F03 | Personal experiments and causal uncertainty | Design a bounded baseline/intervention comparison and name confounders |
 | F04 | Systems thinking and bottlenecks | Identify a plausible leverage point and unintended consequences |
 | F05 | Review and adaptation | Decide whether to continue, revise or abandon a method using evidence |
 | G01 | Maintenance and recovery from lapses | Design a lapse-recovery plan without shame or rigid streaks |
 | G02 | Context change and generalization | Adapt a routine to a new environment and retest it |
-| G03 | Skill progression, challenge and feedback | Select manageable task difficulty and distinguish skill from habit |
+| G03 | Skill progression, individual differences, challenge and feedback | Select manageable task difficulty and distinguish skill from habit |
 | G04 | Ethical gamification and rewards | Evaluate optional game mechanics against autonomy and real outcomes |
-| G05 | Goal disengagement, tradeoffs and sustainable routines | Identify when persistence is counterproductive and revise priorities |
+| G05 | Goal adjustment, disengagement, reengagement and sustainable routines | Identify when persistence is counterproductive and revise priorities |
 | H01 | Life redesign workshop | Produce a values-aligned vision and noncoercive anti-vision |
 | H02 | Select and prioritize a change | Justify one behavior using COM-B and feasibility |
 | H03 | 90-day plan and recovery protocol | Produce a realistic intervention, measures and review schedule |
@@ -62,5 +62,16 @@ See [Evidence register](research/EVIDENCE.md). Use established COM-B and behavio
 - Do not make gamification compulsory or replace autonomy with points.
 - Start with one feasible behavior, not a mandatory six-habit challenge.
 
-## Status
-Design draft only. Targeted narrative research, not a systematic review; selected articles were available at abstract or indexed-extract level, not all full texts; selected official Huberman transcript sections inspected, not complete audiovisual recordings. The uploaded Atomic Habits table of contents and relevant excerpts inspected, not full-book close reading. No independent design review, route adoption, lesson package, formal readiness, or skill changes claimed. Before teaching: approve scope/workload/route, complete source-level verification and author/validate S01/A01 materials under existing Curriculum Architect and DLA requirements.
+## R2 design decisions and traceability
+- Preserve all 40 stable session IDs, eight modules and the 80-hour proposed workload. No extra standalone prerequisite course, no unapproved workload adoption. Embed just-in-time foundations in A04/C01 and F02/F03; neuroscience mechanisms taught in C and retrieved in applied modules without duplication.
+- Distinguish behavioral frequency, automaticity, actual skill and meaningful life outcomes. Use task-specific self-efficacy, self-concordance and structural constraints; don't equate confidence or productivity with wellbeing.
+- Goal adjustment includes disengagement and reengagement, not persistence at any cost. Gamification is optional, with no compulsory streaks, punishment or comparison. Single-person observations inform decisions, not universal causal claims.
+- [Coverage and assessment matrix](curriculum/ASSESSMENT-MATRIX.md): 40 objective/evidence specifications, source mappings, dependencies, anticipated misconceptions, rubric, permitted aids, feedback and progression rules; book/video/topic crosswalk.
+- [Evidence register](research/EVIDENCE.md): retain 33 R1 sources and append 23 R2 evidence entries. The R2 review covers the five previously identified topical gaps, plus related supporting concepts. Evidence strength and access remain source-specific.
+- Learner-facing explanations and evaluations in Persian with English terminology; authoring in English by default. Public repository only contains original design, research references and public task specifications. Private assessment keys, personal data and restricted books remain outside it.
+- H05 is a delayed review, planned at least one week after H04 where feasible; no mandatory 90-day wait for educational evaluation. The optional 90-day behavioral experiment is separate from the 80 hours and may continue after teaching. No guaranteed life outcomes.
+- Design is a synthesis of established frameworks, not a new empirically validated theory. No formal review or teaching authorization inferred from this commit.
+
+## Status and remaining gates
+R2 closes the identified design-level research coverage gaps and supplies a proposed assessment architecture. Targeted narrative review, not a systematic review. Some new and prior articles available only as abstracts or indexed excerpts; full-text access remains unverified for others. Selected official Huberman transcript/excerpts and the uploaded Atomic Habits table of contents/relevant excerpts are not complete close readings or audiovisual inspection. Full prior locator audit was not repeated. No course or skill release, independent review, learner evaluation, complete textbook/workbook, formal readiness or automatic mentor access claimed.
+Next: owner decision on exact proposed architecture, ORIGINAL route and workload; complete source-specific reading/access/rights checks, prepare separate A01 learner textbook/workbook and instructor dossier with private items, validate and independently review applicable material, then obtain authorized teaching start. No skill changes.
